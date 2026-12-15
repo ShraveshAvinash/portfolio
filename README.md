@@ -2,6 +2,8 @@
 
 Personal portfolio website for **Shravesh Mani**, a Cybersecurity Analyst focused on vulnerability management, endpoint investigations, identity security, and practical risk remediation.
 
+https://shraveshavinash.github.io/portfolio/
+
 ## Highlights
 
 - Responsive, mobile-friendly single-page portfolio
